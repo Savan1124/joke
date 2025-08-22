@@ -1,0 +1,36 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.joke-box {
+    background-color: #fffbea;
+    max-width: 600px;
+    border: 2px dashed #ffc107;
+}
+
+#setup {
+    color: #333;
+}
+
+#punchline {
+    color: #28a745;
+}
+
+button:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+@media (max-width: 576px) {
+    .joke-box {
+        padding: 2rem 1rem;
+    }
+    #setup,
+    #punchline {
+        font-size: 1.1rem;
+    }
+    button {
+        font-size: 1rem;
+        padding: 0.75rem 1.5rem;
+    }
+}
